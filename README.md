@@ -56,3 +56,7 @@ First run will open a browser for YouTube OAuth authentication. Token is cached 
 
 Python · FFmpeg · OpenAI API · YouTube Data API v3 · OAuth 2.0  
 AI-assisted development (Claude, GitHub Copilot) — architecture, requirements, QA validation and debugging by me.
+
+## License
+
+[MIT](LICENSE). `ai_video_editor.py` can use `pedalboard`, which is GPL-3.0: if you distribute a program that includes it, the whole program follows the GPL.
