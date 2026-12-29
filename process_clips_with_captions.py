@@ -20,8 +20,8 @@ from pathlib import Path
 # =============================================================================
 # SETTINGS
 # =============================================================================
-VIDEO_PATH = Path(r"G:\pelosi-trades-youtube - Copy.mp4")
-OUTPUT_DIR = Path(r"C:\your_project_folder\clips_output")
+VIDEO_PATH = Path("input.mp4")
+OUTPUT_DIR = Path("clips_output")
 
 MIN_DURATION = 60.0   # seconds
 MAX_DURATION = 120.0  # seconds
